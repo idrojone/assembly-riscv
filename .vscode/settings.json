@@ -1,0 +1,12 @@
+{
+  "files.associations": {
+    "*.s": "riscv",
+    "*.asm": "riscv",
+    "*.S": "riscv"
+  },
+  "[riscv]": {
+    "editor.tabSize": 8,
+    "editor.insertSpaces": false,
+    "editor.rulers": [100]
+  }
+}

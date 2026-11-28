@@ -1,0 +1,12 @@
+# Volcados y salidas generadas por RARS
+*.hex
+dump.*
+salida.txt
+
+# Sistema
+Thumbs.db
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
